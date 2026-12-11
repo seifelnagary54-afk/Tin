@@ -1,0 +1,13 @@
+# Python environment and cache (each PC makes its own with Install Tin.bat)
+.venv/
+__pycache__/
+*.pyc
+
+# Old backup copies (not needed on GitHub)
+_backup*/
+_to_delete/
+
+# Personal data - never upload
+*.log
+settings.json
+*.env
